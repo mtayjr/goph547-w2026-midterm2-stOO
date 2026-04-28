@@ -1,0 +1,34 @@
+Part IV(a)
+Observation point: X = 150 m, Y = 150 m
+Observation elevation z = 1335.0 m
+Datum elevation z_d = 1500.0 m
+Delta z = z_d - z = 165.0 m
+
+Free-air correction      = -50.9190 mGal
+Bouguer plate correction = 12.1073 mGal
+Terrain correction       = 0.067116 mGal
+
+Part IV(b)
+2D trapezoidal integral of gz dA = 24858750.0000 mGal·m^2
+2D trapezoidal integral of gz dA = 248.587500 m^3/s^2
+Estimated excess mass            = 5.928069e+11 kg
+
+Horizontal derivatives at interior points:
+(X, Y) = (50, 50) m : dg/dx = 5.1800 mGal/m, dg/dy = 4.9700 mGal/m, |grad| = 7.1787 mGal/m
+(X, Y) = (100, 50) m : dg/dx = -0.8900 mGal/m, dg/dy = 5.9300 mGal/m, |grad| = 5.9964 mGal/m
+(X, Y) = (150, 50) m : dg/dx = -5.0300 mGal/m, dg/dy = 4.8000 mGal/m, |grad| = 6.9528 mGal/m
+(X, Y) = (50, 100) m : dg/dx = 5.3500 mGal/m, dg/dy = -1.3200 mGal/m, |grad| = 5.5104 mGal/m
+(X, Y) = (100, 100) m : dg/dx = 0.2000 mGal/m, dg/dy = -0.7600 mGal/m, |grad| = 0.7859 mGal/m
+(X, Y) = (150, 100) m : dg/dx = -6.0100 mGal/m, dg/dy = -0.1800 mGal/m, |grad| = 6.0127 mGal/m
+(X, Y) = (50, 150) m : dg/dx = 4.0400 mGal/m, dg/dy = -4.6700 mGal/m, |grad| = 6.1750 mGal/m
+(X, Y) = (100, 150) m : dg/dx = 0.2500 mGal/m, dg/dy = -5.7600 mGal/m, |grad| = 5.7654 mGal/m
+(X, Y) = (150, 150) m : dg/dx = -4.5200 mGal/m, dg/dy = -4.9800 mGal/m, |grad| = 6.7254 mGal/m
+
+Maximum horizontal derivative = 7.1787 mGal/m
+Location of maximum derivative = (50.0, 50.0)
+Maximum anomaly g_max          = 1059.0000 mGal
+Smith depth estimate           = 147.5204 m
+
+Part IV(d) Bonus
+Upward continued value at (50,50,1550)   = 564.5320 mGal
+Downward continued value at (50,50,1450) = 3125.2215 mGal
